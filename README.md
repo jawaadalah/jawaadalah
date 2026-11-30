@@ -10,7 +10,7 @@
 
 ## 👋 About Me
 
-I'm **Jawaadalah (J-DEV)**, a fullstack developer from **Sidoarjo, Indonesia** 🇮🇩. I design and build complete products end-to-end — **AI agents**, **native Android apps**, **Python backends**, and **automation** that keeps working on its own.
+I'm **Jawaadalah (J-DEV)**, a fullstack developer from **Indonesia** 🇮🇩. I design and build complete products end-to-end — **AI agents**, **native Android apps**, **Python backends**, and **automation** that keeps working on its own.
 
 - 🤖 Currently building **[Your Agent](https://github.com/jawaadalah/your-agent)** — a personal AI agent app with its own APK factory
 - 🧠 I work across the whole stack: Kotlin Android · Python APIs · CI/CD · deployment
@@ -64,6 +64,6 @@ I'm **Jawaadalah (J-DEV)**, a fullstack developer from **Sidoarjo, Indonesia** �
 
 *“Build it end-to-end. Verify it live. Ship it.”*
 
-**Jawaadalah · J-DEV** — Sidoarjo, Indonesia
+**Jawaadalah · J-DEV** — Indonesia
 
 </div>
