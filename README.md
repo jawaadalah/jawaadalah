@@ -38,7 +38,7 @@ I'm **Jawaadalah (J-DEV)**, a fullstack developer from **Indonesia** 🇮🇩. I
 - 🧩 **16 agent skills** — calculator, notes, long-term memory, web fetch, project generator, **APK factory**, and a **core fullstack skill** (backend API + web frontend in one command)
 - 🏭 **APK Factory** — AI writes the code, validators check it, GitHub Actions builds the APK
 - 🌍 **12 languages** UI & AI answers · 🪙 live token usage & backend quota · 🔐 confirmation gate for destructive actions
-- 🐍 Backend: pure-Python stdlib, live at [jawaadalah.pythonanywhere.com](https://jawaadalah.pythonanywhere.com/health)
+- 🐍 Backend: pure-Python stdlib
 
 <div align="center">
 
